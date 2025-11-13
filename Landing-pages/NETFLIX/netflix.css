@@ -1,0 +1,214 @@
+* {
+    margin: 0%;
+    padding: 0%;
+     font-family: 'poppins' , sans-serif ;
+     box-sizing: border-box;   
+}
+body {
+     background: #00081d;
+     color: white;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+nav img{   
+    width: 180x;
+    height: 100px;
+    cursor: pointer;
+    display: block;
+}
+
+nav button{
+    background  : #db0001;
+    color: white;
+     border: 0;
+     outline: 0;
+     padding: 9px 20px;
+     font-size: 13px;
+     border-radius: 4px;
+     margin-right: 20px;
+     cursor: pointer;
+     font-weight: bold;
+}
+
+.language-btn img{
+       max-width: 10px;
+       height: auto;
+       margin-left: 10px;
+}
+
+.language-btn {
+    display: inline-flex;
+    align-items: center;
+    background: transparent;
+    border: 1px solid rgb(123, 123, 123) ; 
+    justify-content: flex-end;
+    margin-right: 10px  ;
+    position:right; 
+    font-weight: 600;
+}
+
+.bg{
+    display: flex;
+    width: 90%;
+    margin: auto;
+    height: 100vh;
+    background: linear-gradient(rgba(5,5,22,0.9),rgba(5,5,22,0.9)), url(Netflix\ India\ –\ Watch\ TV\ Shows\ Online\,\ Watch\ Movies\ Online_files/);
+    background-size: cover;
+    border: 1px solid none;
+    /* padding:35px ; */
+    filter:opacity(0.3) ;
+    position:relative ;
+    margin-top: -20px;
+}
+
+.header-content{
+      filter: opacity(1);
+      position: absolute;
+      top: 50%;
+      left: 30%;
+      transform: translate(-50%,-50%);
+}
+
+.header-content h1{
+    font-weight:bolder;
+    color: white;
+     font-size: 3.3rem;
+     max-width: 500px;
+     line-height: 70px;
+     margin-top: 170px;
+}
+
+.header-content h3{
+     margin:16px 0 30px 0;
+     font-size: 1.2rem;
+     font-weight: 700;
+}
+.header-content p{
+
+    margin-bottom: 15PX;
+    max-width: 450PX;
+}
+
+.email-signup input{
+    background: rgb(27, 26, 26);
+    border: 1px solid rgb(130, 130, 130);
+    padding: 18px 120px 18px 18px;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+.email-signup button{
+    background:#db0001 ;
+    color: white;
+    font-weight: bold;
+    font-size: large;
+    border: 1px solid #db0001;
+    padding: 15px 30px 15px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition-timing-function: cubic-bezier(0.9, 0, 0.51, 1);
+    transition-duration: 250ms;
+    transition-property: background-color, border-color;
+}
+.email-signup button :hover{
+    color:  #150303;
+    background: #00081d;
+}
+.features{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.text-col{
+    margin: 100px;
+    width: 360px;
+}
+
+.img-col img{
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    position: RIGHT;
+    margin-left: 650px;
+    margin-top: -150px;
+    width: 500px;
+}
+
+
+/* Code For Boxes */
+.container{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.col-image{
+    width: 90%;
+}
+H2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.container p {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.col-4 img{
+    width: 100% !important;
+    position: relative;
+}
+.col-3 img{
+    width: 500px;
+    size: 1.25rem;
+}
+.accordion{
+    margin: 60px auto;
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+}
+.accordion li{
+    list-style: none;
+    width: 100%;
+    padding: 5px;
+}
+.accordion li label{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    background: #303030;
+    margin-bottom: 2px;
+    cursor: pointer;
+    position: relative;
+}
+label::after{
+    content: '+';
+    font-size: 35px;
+    position: absolute;
+    right: 20px; 
+}
+input[type="radio"]{
+    display: none;
+}
+.accordion .content{
+    background: #303030;
+    text-align: left;
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+}
+.accordion input[type="radio"]:checked + label + .content{
+    max-height: 600px;
+    padding: 30px 20px;
+}

@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Barlow',sans-serif; 
+}
+
+body{
+    background-image: url(starter-code/assets/destination/background-destination-desktop.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+ }
+.logo{
+    width: 10%;
+}
+.navdiv{
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     margin: 2.5em 2em;
+     margin-right: 0;
+}
+hr{
+    border: 1px solid rgb(69, 69, 69);
+    width: 400px;
+    margin-right: -20px;
+    z-index: 2;
+}
+ span{
+    font-weight: 600;
+    margin-right: 0.7em;
+ }
+ ul{
+    margin-right: 80px;
+ }
+ .blur{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(150px);
+    width: 800px;
+    height: 80px;
+ }
+li{
+    list-style: none;
+    display: inline-block;
+    padding-right: 2em;
+    line-height: 5;
+     text-transform: uppercase;
+     font-weight: 100;
+     cursor: pointer;
+}
+li a{
+    color: white;
+    text-decoration: none;
+}
+
+a::after{
+    content: "";
+    height: 2PX;
+    width: 100%;
+    position: relative;
+    background-color: white;
+    display: block;
+    opacity: 0;
+    bottom: 5px;
+    left: 0;
+    pointer-events: none;
+    transform: scale(0,1);
+    transition:all .3s;
+}
+a:hover::after,
+a:focus::after{
+    opacity: 1;
+    transform: scale(1 , 1);
+}
+
+.num{
+    color: rgba(170, 170, 170, 0.347);
+}
+
+h3{
+    display: flex;
+    margin: 70px 140px;
+    font-weight: 450;
+    letter-spacing: 3px;
+}
+
+.img1{
+    width: 39px;
+    height: 60%;
+    margin-left: 120px;
+    padding: 30px 0;
+}

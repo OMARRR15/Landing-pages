@@ -1,0 +1,12 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'montserrat',sans-serif; 
+}
+body {
+    color: rgb(255, 255, 255);
+    height: 100vh;
+}
+
+

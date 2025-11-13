@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Barlow',sans-serif; 
+}
+
+body{
+    background-image: url();
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+ }
+.logo{
+    width: 10%;
+}
+.navdiv{
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     margin: 2.5em 2em;
+     margin-right: 0;
+}
+hr{
+    border: 1px solid rgb(69, 69, 69);
+    width: 400px;
+    margin-right: -20px;
+    z-index: 2;
+}
+ span{
+    font-weight: 600;
+    margin-right: 0.7em;
+ }
+ ul{
+    margin-right: 80px;
+ }
+ .blur{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(150px);
+    width: 800px;
+    height: 80px;
+ }
+li{
+    list-style: none;
+    display: inline-block;
+    padding-right: 2em;
+    line-height: 5;
+     text-transform: uppercase;
+     font-weight: 100;
+     cursor: pointer;
+}
+li a{
+    color: white;
+    text-decoration: none;
+}
+
+a::after{
+    content: "";
+    height: 2PX;
+    width: 100%;
+    position: relative;
+    background-color: white;
+    display: block;
+    opacity: 0;
+    bottom: 5px;
+    left: 0;
+    pointer-events: none;
+    transform: scale(0,1);
+    transition:all .3s;
+}
+a:hover::after,
+a:focus::after{
+    opacity: 1;
+    transform: scale(1 , 1);
+}
+
+h1{
+    font-family: 'Noto serif' , sans-serif;
+    font-size: 100px;
+    font-weight: 300;
+    letter-spacing: 9px;
+}
+
+h3{
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 2;
+    letter-spacing:3px;
+    opacity: 0.9;
+}
+p {
+    text-wrap: wrap;
+    margin-left: 30px ;
+    margin-top: 25px;
+    line-height: 1.7;
+    opacity: 0.7;
+}
+.cnt-btn{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: -150px;
+}
+
+.center {
+      width: 30%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin: 80px 100px ;
+}
+
+.explore{
+    margin:0 160px;
+    font-size: 30px;
+    font-family: 'Noto serif' , sans-serif;
+    font-weight: 350;
+    border-radius: 50%;
+    padding: 100px 50px;
+    border-style: none;
+    position: relative; 
+    background-color: white;
+    z-index: 2;
+}
+
+.right{
+    width: 30%;
+    height:30%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    padding:  70px;
+    margin-right: 70px;
+    transition: all 0.2s ease-in;
+}
+
+.right:hover{
+    background-color: rgba(255, 255, 255, 0.285);
+}
